@@ -1,6 +1,5 @@
-build/*
+build
 .vscode
 out/*
 dist
 lib/*
-/data/users.json
