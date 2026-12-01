@@ -1,0 +1,9 @@
+{
+  "serverPort": 4567,
+  "threadPoolSize": 10,
+  "gameDurationSeconds": 199,
+  "gamesFile": "data/Connections_Data.json",
+  "gamesBatchSize": 100,
+  "usersFile": "data/users.json",
+  "persistenceIntervalSeconds": 30
+}
